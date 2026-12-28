@@ -1,8 +1,8 @@
 {
-  "versao": "0.1.0",
-  "alpha": "0.1",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelhub-updates/main/PixelHub_Alpha_0.1_painel.zip",
-  "sha256": "9e2f2960e99d76c7588961294957f2033ed9a2520113c2f3088b0929c70616aa",
-  "tamanho": 19369,
-  "notas": "Pixel Hub Alpha 0.1: lancador proprio da linha Pixel (Premiere + After). Baixa/instala/atualiza os 6 plugins ativos por dentro, com progresso. PixelOrbit pausado, fora do Hub. Sem prova no host ainda."
+  "versao": "0.2.0",
+  "alpha": "0.2",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelhub-updates/main/PixelHub_Alpha_0.2_painel.zip",
+  "sha256": "cab8f4cf5e4cc29e85c0ea1d2a96a878bcb1c3c53c794ad9d4bc804f096892c3",
+  "tamanho": 22140,
+  "notas": "Pixel Hub Alpha 0.2: lancador proprio da linha Pixel (Premiere + After). Baixa/instala/atualiza os 6 plugins ativos por dentro, com progresso. PixelOrbit pausado, fora do Hub. Sem prova no host ainda."
 }
